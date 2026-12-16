@@ -7,7 +7,6 @@ Estudo de caso teórico e de modelagem (100% conceitual, sem código) aprofundan
 * `README.md`: Visão consolidada da Parte 2, RNFs priorizados, ADRs, simulação de crise e reflexão arquitetural.
 * `docs/estudo-de-caso-parte-2-adrs.pdf`: Documento completo da defesa arquitetural e ADRs.
 * `adr/`: Registros individuais de decisão arquitetural (`adr-001-ecommerce.md`, `adr-002-app-bancario.md`, `adr-003-jogo-multiplayer.md`).
-* `slides/`: Apresentação em PDF / slides para a defesa oral (incluindo visão C4 Model e simulação de crise).
 
 ---
 
