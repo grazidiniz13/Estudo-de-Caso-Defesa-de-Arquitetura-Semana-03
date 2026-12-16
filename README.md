@@ -1,4 +1,3 @@
-[readme_md.md](https://github.com/user-attachments/files/36411418/readme_md.md)
 # Estudo de Caso (Parte 2): Defesa Arquitetural e ADRs
 
 Estudo de caso teórico e de modelagem (100% conceitual, sem código) aprofundando a escolha de estilos arquiteturais para três sistemas — **E-commerce**, **App Bancário** e **Jogo Multiplayer** — com refinamento de requisitos não-funcionais (RNFs), atributos de qualidade (**ISO/IEC 25010**), registros de decisão arquitetural (**ADRs**), simulação de crise e defesa executiva para *stakeholders*.
